@@ -91,6 +91,6 @@ The Decision Tree model produced highly reliable predictions for transformer fau
 ## 🔹 Author
 
 **Ranjeet Choudhary**
-[LinkedIn](https://linkedin.com/in/ranjeet-choudhary-3a0848290) | [GitHub](https://github.com/Charan19)
+[LinkedIn](https://www.linkedin.com/in/ranjeet-choudhary-39a684290) | [GitHub](https://github.com/Chran19)
 
 ---
